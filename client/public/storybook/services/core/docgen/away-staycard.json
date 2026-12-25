@@ -1,0 +1,77 @@
+{
+  "components": {
+    "away-staycard": {
+      "id": "away-staycard",
+      "path": "./client/src/components/stay/StayCard.stories.tsx",
+      "name": "StayCard",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StayCard",
+        "exportName": "StayCard",
+        "filePath": "client/src/components/stay/StayUI.tsx",
+        "props": {
+          "stay": {
+            "name": "stay",
+            "required": true,
+            "type": {
+              "name": "Stay"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "client/src/components/stay/StayUI.tsx"
+              }
+            ]
+          },
+          "trip": {
+            "name": "trip",
+            "required": false,
+            "type": {
+              "name": "Trip"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "client/src/components/stay/StayUI.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "stay": {
+          "name": "stay",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Stay"
+          },
+          "table": {
+            "type": {
+              "summary": "Stay"
+            }
+          }
+        },
+        "trip": {
+          "name": "trip",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Trip"
+          },
+          "table": {
+            "type": {
+              "summary": "Trip"
+            }
+          }
+        }
+      }
+    }
+  }
+}

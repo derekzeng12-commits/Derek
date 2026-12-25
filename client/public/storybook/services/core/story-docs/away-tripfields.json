@@ -1,0 +1,55 @@
+{
+  "components": {
+    "away-tripfields": {
+      "id": "away-tripfields",
+      "name": "TripStory",
+      "path": "./client/src/components/stay/TripFields.stories.tsx",
+      "import": "import { Button, PriceBreakdown, TripFields } from 'awaystay';",
+      "stories": {
+        "away-tripfields--editable": {
+          "id": "away-tripfields--editable",
+          "name": "Editable",
+          "snippet": "const Editable = () => <TripFields />;",
+          "template": [
+            "const Editable = () => <TripFields",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "away-tripfields--invalid-dates": {
+          "id": "away-tripfields--invalid-dates",
+          "name": "Invalid Dates",
+          "snippet": "const InvalidDates = () => <TripFields invalid />;",
+          "template": [
+            "const InvalidDates = () => <TripFields",
+            {
+              "kind": "attr",
+              "arg": "invalid",
+              "text": " invalid",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "invalid"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

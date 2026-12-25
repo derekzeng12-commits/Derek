@@ -1,0 +1,141 @@
+{
+  "components": {
+    "away-button": {
+      "id": "away-button",
+      "name": "Button",
+      "path": "./client/src/components/stay/Button.stories.tsx",
+      "import": "import { Button } from 'awaystay';",
+      "stories": {
+        "away-button--primary": {
+          "id": "away-button--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <Button variant=\"primary\">Reserve your escape</Button>;",
+          "template": [
+            "const Primary = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Reserve your escape"
+            },
+            "</Button>;"
+          ]
+        },
+        "away-button--secondary": {
+          "id": "away-button--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => <Button variant=\"secondary\">Keep exploring</Button>;",
+          "template": [
+            "const Secondary = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Keep exploring"
+            },
+            "</Button>;"
+          ]
+        },
+        "away-button--ghost": {
+          "id": "away-button--ghost",
+          "name": "Ghost",
+          "snippet": "const Ghost = () => <Button variant=\"ghost\">Reset filters</Button>;",
+          "template": [
+            "const Ghost = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"ghost\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Reset filters"
+            },
+            "</Button>;"
+          ]
+        },
+        "away-button--disabled": {
+          "id": "away-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <Button disabled>Reserve your escape</Button>;",
+          "template": [
+            "const Disabled = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Reserve your escape"
+            },
+            "</Button>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

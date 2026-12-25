@@ -1,0 +1,79 @@
+{
+  "components": {
+    "away-staycard": {
+      "id": "away-staycard",
+      "name": "StayCard",
+      "path": "./client/src/components/stay/StayCard.stories.tsx",
+      "import": "import { FavoriteButton, Rating, StayCard } from 'awaystay';\nimport { stays } from '@/lib/stays';",
+      "stories": {
+        "away-staycard--coastal": {
+          "id": "away-staycard--coastal",
+          "name": "Coastal",
+          "snippet": "const Coastal = () => <StayCard stay={stays[0]} />;",
+          "template": [
+            "const Coastal = () => <StayCard",
+            {
+              "kind": "attr",
+              "arg": "stay",
+              "text": " stay={stays[0]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "stay"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "away-staycard--cabin": {
+          "id": "away-staycard--cabin",
+          "name": "Cabin",
+          "snippet": "const Cabin = () => <StayCard stay={stays[2]} />;",
+          "template": [
+            "const Cabin = () => <StayCard",
+            {
+              "kind": "attr",
+              "arg": "stay",
+              "text": " stay={stays[2]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "stay"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "away-staycard--wishlist-toggle": {
+          "id": "away-staycard--wishlist-toggle",
+          "name": "Wishlist Toggle",
+          "snippet": "const WishlistToggle = () => <FavoriteButton stay={stays[0]} />;",
+          "template": [
+            "const WishlistToggle = () => <FavoriteButton stay={stays[0]} />;"
+          ]
+        },
+        "away-staycard--rating-label": {
+          "id": "away-staycard--rating-label",
+          "name": "Rating Label",
+          "snippet": "const RatingLabel = () => <Rating stay={stays[0]} />;",
+          "template": [
+            "const RatingLabel = () => <Rating stay={stays[0]} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

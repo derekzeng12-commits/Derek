@@ -1,0 +1,46 @@
+{
+  "components": {
+    "away-navigation": {
+      "id": "away-navigation",
+      "name": "ChromeStory",
+      "path": "./client/src/components/stay/Chrome.stories.tsx",
+      "import": "import { Button, Footer, Header, InfoDialog } from 'awaystay';",
+      "stories": {
+        "away-navigation--shared-header": {
+          "id": "away-navigation--shared-header",
+          "name": "Shared Header",
+          "snippet": "const SharedHeader = () => <ChromeStory />;",
+          "template": [
+            "const SharedHeader = () => <ChromeStory",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "away-navigation--shared-footer": {
+          "id": "away-navigation--shared-footer",
+          "name": "Shared Footer",
+          "snippet": "const SharedFooter = () => <Footer />;",
+          "template": [
+            "const SharedFooter = () => <Footer />;"
+          ]
+        },
+        "away-navigation--accessible-dialog": {
+          "id": "away-navigation--accessible-dialog",
+          "name": "Accessible Dialog",
+          "snippet": "const AccessibleDialog = () => <DialogStory />;",
+          "template": [
+            "const AccessibleDialog = () => <DialogStory />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

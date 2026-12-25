@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Explore stays"},{"path":"/listing/:id","title":"Listing Detail"},{"path":"/booking/:id","title":"Booking Confirmation"},{"path":"/storybook/index.html","title":"Storybook component library"}]}

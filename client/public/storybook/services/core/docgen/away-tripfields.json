@@ -1,0 +1,138 @@
+{
+  "components": {
+    "away-tripfields": {
+      "id": "away-tripfields",
+      "path": "./client/src/components/stay/TripFields.stories.tsx",
+      "name": "TripStory",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TripFields",
+        "exportName": "TripFields",
+        "filePath": "client/src/components/stay/StayUI.tsx",
+        "props": {
+          "trip": {
+            "name": "trip",
+            "required": true,
+            "type": {
+              "name": "Trip"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "client/src/components/stay/StayUI.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(trip: Trip) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "client/src/components/stay/StayUI.tsx"
+              }
+            ]
+          },
+          "maxGuests": {
+            "name": "maxGuests",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "client/src/components/stay/StayUI.tsx"
+              }
+            ]
+          },
+          "inline": {
+            "name": "inline",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "client/src/components/stay/StayUI.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "trip": {
+          "name": "trip",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Trip"
+          },
+          "table": {
+            "type": {
+              "summary": "Trip"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(trip: Trip) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(trip: Trip) => void"
+            }
+          }
+        },
+        "maxGuests": {
+          "name": "maxGuests",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "inline": {
+          "name": "inline",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

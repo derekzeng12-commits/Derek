@@ -1,0 +1,9 @@
+{
+  "brand": { "name": "away.", "description": "Airbnb-inspired coursework design study" },
+  "color": { "background": "#FBFAF7", "ink": "#242522", "primary": "#F35B50", "border": "#E6E5DF", "muted": "#73756E", "softGreen": "#F0F0E7" },
+  "typography": { "body": "DM Sans", "display": "DM Serif Display", "desktopHero": 59, "pageTitle": 47, "sectionTitle": 34, "cardTitle": 14 },
+  "spacing": { "unit": 4, "desktopPageMargin": 80, "cardGap": 24 },
+  "radius": { "hero": 15, "card": 12, "button": 8 },
+  "frames": { "width": 1440, "pages": ["01-Home", "02-Listing-Detail", "03-Booking-Confirmation"] },
+  "note": "A reference JSON, not a Figma Variables import format. Create native variables manually or adapt to your plugin schema."
+}

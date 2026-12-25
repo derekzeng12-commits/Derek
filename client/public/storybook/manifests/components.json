@@ -1,0 +1,49 @@
+{
+  "v": 1,
+  "components": {
+    "away-button": {
+      "id": "away-button",
+      "name": "Button",
+      "docgen": {
+        "$ref": "../services/core/docgen/away-button.json#/components/away-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/away-button.json#/components/away-button"
+      }
+    },
+    "away-navigation": {
+      "id": "away-navigation",
+      "name": "ChromeStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/away-navigation.json#/components/away-navigation"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/away-navigation.json#/components/away-navigation"
+      }
+    },
+    "away-staycard": {
+      "id": "away-staycard",
+      "name": "StayCard",
+      "docgen": {
+        "$ref": "../services/core/docgen/away-staycard.json#/components/away-staycard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/away-staycard.json#/components/away-staycard"
+      }
+    },
+    "away-tripfields": {
+      "id": "away-tripfields",
+      "name": "TripStory",
+      "docgen": {
+        "$ref": "../services/core/docgen/away-tripfields.json#/components/away-tripfields"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/away-tripfields.json#/components/away-tripfields"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

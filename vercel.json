@@ -1,0 +1,6 @@
+{
+  "buildCommand": "pnpm build:coursework",
+  "outputDirectory": "dist/public",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "rewrites": [{ "source": "/((?!images/|fonts/|assets/|storybook/|api/|manus-routes\\.json|favicon\\.svg).*)", "destination": "/index.html" }]
+}
